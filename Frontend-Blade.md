@@ -13,5 +13,5 @@ This is the master page responsible for loading the header and footer of all fro
 * @push('webpage.styles') - Push new styles to the master page loader.
 * @push('webpage.scripts') - Push new scripts to master page loader.
 
-Webpage will always refer to the frameworks master page loader.
+Webpage will always refer to the frameworks master page loader. <br>
 Page will always refer to the websites specific files.
