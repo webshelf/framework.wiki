@@ -6,6 +6,6 @@ This is the master page responsible for loading the header and footer of all fro
 A @yield('webpage.content') exists for all other views to attach data on.
 
 **Blade directive Extensions.**
-@section('webpage.title') - Render master page with title.
-@push('webpage.styles') - Push new styles to the master page loader.
-@push('webpage.scripts') - Push new scripts to master page loader.
+* @section('webpage.title') - Render master page with title.
+* @push('webpage.styles') - Push new styles to the master page loader.
+* @push('webpage.scripts') - Push new scripts to master page loader.
