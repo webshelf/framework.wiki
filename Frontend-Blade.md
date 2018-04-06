@@ -12,3 +12,6 @@ This is the master page responsible for loading the header and footer of all fro
 * @section('webpage.title') - Render master page with title.
 * @push('webpage.styles') - Push new styles to the master page loader.
 * @push('webpage.scripts') - Push new scripts to master page loader.
+
+Webpage will always refer to the frameworks master page loader.
+Page will always refer to the websites specific files.
