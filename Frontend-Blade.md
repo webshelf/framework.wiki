@@ -10,6 +10,7 @@ This is the master page responsible for loading the header and footer of all fro
 
 **Blade directive Extensions.**
 * @section('webpage.title') - Render master page with title.
+* @section('webpage.content') - The content to be rendered inside the master page.
 * @push('webpage.styles') - Push new styles to the master page loader.
 * @push('webpage.scripts') - Push new scripts to master page loader.
 
